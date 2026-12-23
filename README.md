@@ -1,3 +1,4 @@
 # DOOM
 MY project
-it oroject made by vishal bringne
+it project made by vishal bringne
+it file shows my first project 
